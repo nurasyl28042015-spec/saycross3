@@ -1,0 +1,43 @@
+{
+
+  "appId": "com.saycross.game",
+
+  "appName": "SayCross",
+
+  "webDir": "www",
+
+  "android": {
+
+    "backgroundColor": "#EDF3F9"
+
+  }
+
+}
+
+
+
+3. package.json
+
+{
+
+  "name": "saycross",
+
+  "version": "1.0.0",
+
+  "private": true,
+
+  "dependencies": {
+
+    "@capacitor/core": "latest",
+
+    "@capacitor/android": "latest"
+
+  },
+
+  "devDependencies": {
+
+    "@capacitor/cli": "latest"
+
+  }
+
+}
